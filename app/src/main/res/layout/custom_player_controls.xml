@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simplified controller; Media3 default controls are used with extras -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Media3 PlayerControlView will inflate its own layout;
+         we keep this file for potential future customization -->
+</merge>

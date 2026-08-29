@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Anime HLS Player</string>
+    <string name="hint_url">Вставте посилання на сторінку аніме / серії</string>
+    <string name="btn_watch">Дивитися</string>
+    <string name="btn_test">Тестове посилання</string>
+    <string name="loading">Завантаження потоку…</string>
+    <string name="error_no_stream">Не вдалося знайти HLS-потік (.m3u8)</string>
+    <string name="error_network">Помилка мережі</string>
+    <string name="default_test_url">https://v1.animeon.co/anime/3012-rakudai-kenja-no-gakuin-musou-nidome-no-tensei-s-rank-cheat-majutsushi-boukenroku</string>
+</resources>
